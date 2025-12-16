@@ -1,4 +1,4 @@
-from google.adk.agents.llm_agent import Agent
+# from google.adk.agents.llm_agent import Agent
 from google.adk.agents import Agent
 from google.adk.models.google_llm import Gemini
 from google.adk.runners import InMemoryRunner
@@ -57,7 +57,7 @@ print("✅ Runner created.")
 
 async def run_agent():
     while True:
-        if question := input("Enter your question (or 'exit' to quit): "):
+        if question := input("Enter your question (or 'exit'): "):
             if question.lower() == 'exit':
                 print("Exiting the agent.")
                 break
@@ -65,5 +65,6 @@ async def run_agent():
             # "What is Agent Development Kit from Google? What languages is the SDK available in?"
             # "What's the weather in London?"
             question)
+        #print(f"Agent Response: {response}")
 
 asyncio.run(run_agent())
